@@ -10,8 +10,8 @@ namespace zuoye2
             #region 控制台初始化
             int w = 50, h = 30;
             ConsoleInit(w, h);
-            #endregion
             E_SceneType nowscene = E_SceneType.begin;
+            #endregion
             #region 场景切换
             while (true)
             {
@@ -382,6 +382,8 @@ namespace zuoye2
         #endregion
 
     }
+
+    //结构体和方法
     #region 枚举场景切换
     enum E_SceneType
     {
@@ -551,4 +553,3 @@ namespace zuoye2
 
 
 }
-
